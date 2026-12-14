@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mx-leading-zero-postcode",
+    "note": "Mexican postcodes keep their leading zero; importing as a number drops it.",
+    "postcode": "06600",
+    "city": "Mexico City",
+    "country": "MX"
+  },
+  {
+    "id": "hk-blank-postcode",
+    "note": "Hong Kong has no postal code; the field must stay empty, not be defaulted or rejected.",
+    "postcode": "",
+    "street": "1 Queen's Road Central, Central",
+    "city": "Hong Kong",
+    "country": "HK"
+  },
+  {
+    "id": "mx-multi-comma-street",
+    "note": "Street line contains commas; split on comma must not break the value.",
+    "street": "Av. Insurgentes Sur 1605, 3er piso, Col. Crédito Constructor",
+    "city": "Mexico City",
+    "country": "MX"
+  }
+]
